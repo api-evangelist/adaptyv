@@ -1,0 +1,25 @@
+aid: adaptyv
+name: Adaptyv
+description: 'Adaptyv is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio;
+  backed by y-combinator) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/adaptyv/apis.yml
+x-type: company
+x-source: harvest:vc-portfolio
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-06'
+modified: '2026-12-06'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+x-backed-by:
+- y-combinator
+common:
+- type: Website
+  url: https://www.adaptyvbio.com/
